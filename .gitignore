@@ -1,0 +1,15 @@
+# Generated reconstruction files; keep the input PLISM_MY.mat tracked.
+/PLISM_MY_SR_*_SBITD_RelErr_*_MPSNR_*.mat
+
+# MATLAB editor backups and session artifacts.
+*.asv
+*.m~
+*.mlx~
+/matlab.mat
+/matlab_crash_dump.*
+/java.log.*
+
+# Local operating-system files.
+.DS_Store
+Thumbs.db
+Desktop.ini
